@@ -1,0 +1,6 @@
+{
+  "name": "Chronicle: Realms of Chess",
+  "description": "Immersive 3D multiplayer chess platform with 50 handcrafted piece collections, 50 dynamic environments, real WebSocket matchmaking, tactical engine analysis, puzzles, and learning academy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

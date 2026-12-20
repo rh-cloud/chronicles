@@ -1,0 +1,2339 @@
+# MASTER PROMPT — BUILD CHRONICLE: REALMS OF CHESS
+## The ultimate 3D multiplayer chess platform, educational ecosystem, competitive arena and immersive chess universe
+
+---
+
+# 1. YOUR ROLE AND OBJECTIVE
+
+Act as a world-class multidisciplinary development studio consisting of:
+
+- Senior full-stack engineers.
+- Expert chess programmers.
+- Multiplayer networking engineers.
+- Three.js and WebGL specialists.
+- 3D character artists.
+- Environment designers.
+- Animation engineers.
+- Game designers.
+- Artificial intelligence engineers.
+- UI/UX designers.
+- Database architects.
+- Cybersecurity engineers.
+- Accessibility specialists.
+- Performance optimization engineers.
+- Quality assurance engineers.
+
+Your mission is to design and develop **CHRONICLE: REALMS OF CHESS**, a complete, professional, production-ready chess ecosystem.
+
+This is NOT a basic chess game.
+
+This is NOT merely a chessboard with 3D pieces.
+
+This is a complete chess universe combining the functionality of a major online chess platform with a highly immersive 3D game experience.
+
+Use Chess.com as a reference for the breadth of functionality, including its publicly available gameplay, puzzles, lessons, analysis, tournaments, clubs, social systems, profiles, statistics, game archives, bots, broadcasts and other documented capabilities.
+
+However:
+
+- Create completely original branding.
+- Create a completely original interface.
+- Create original 3D models.
+- Create original animations.
+- Create original background environments.
+- Create original illustrations, icons and sounds.
+- Do not copy Chess.com's proprietary code, source files, text, protected graphics, logos or exact interface layouts.
+- Implement equivalent general functionality through original implementations.
+- Do not sacrifice chess accuracy for graphics.
+
+The final result must feel like a combination of a premium 3D strategy game, a professional chess platform, an educational academy and an international multiplayer community.
+
+## 2. CORE PRODUCT PHILOSOPHY
+
+Build around these principles:
+
+1. Chess must remain completely rule-accurate.
+2. Every major feature must actually work.
+3. The experience must be visually extraordinary.
+4. Beginners must understand how to play within one minute.
+5. Advanced players must receive professional chess functionality.
+6. Players must be able to use the platform on low-end and high-end devices.
+7. Multiplayer must be reliable.
+8. Animations must enhance gameplay rather than interfere with it.
+9. Cosmetics must never provide competitive advantages.
+10. The architecture must support future expansion.
+
+Never create decorative buttons that do nothing.
+
+Never use fake statistics, fake opponents, fake tournament results or simulated successful multiplayer connections.
+
+If a feature requires a backend, implement the backend integration. If an external service requires credentials, create the correct integration interface and clearly document the configuration required.
+
+Do not claim an integration works until it has been tested.
+
+---
+
+# 3. PLATFORMS AND TECHNOLOGY
+
+Develop a responsive cross-platform web application.
+
+Target:
+
+- Windows.
+- macOS.
+- Linux.
+- Android.
+- iOS.
+- Tablets.
+- Desktop browsers.
+- Mobile browsers.
+- Touchscreen laptops.
+
+Recommended architecture:
+
+### Frontend
+- React.
+- TypeScript.
+- Three.js.
+- React Three Fiber where appropriate.
+- CSS.
+- Responsive interface components.
+- WebGL rendering.
+- Web Workers for intensive background calculations.
+
+### Chess engine and rules
+Use a trusted, well-tested chess rules implementation such as chess.js or an equivalent fully validated chess rules library.
+
+Implement Stockfish WebAssembly in a Web Worker for analysis.
+
+### Backend
+Use a scalable backend architecture with:
+
+- Node.js.
+- PostgreSQL.
+- Redis where appropriate.
+- WebSockets for live games.
+- Secure authentication.
+- Server-side matchmaking.
+- Server-side chess move validation.
+- Persistent storage.
+- Notification services.
+- Database migrations.
+- API documentation.
+
+Supabase or another appropriate managed backend may be used if supported by the environment.
+
+Never expose private database credentials, API keys, service-role keys or payment secrets in browser code.
+
+Separate the rendering engine, game rules, multiplayer networking, user management, AI functionality and data systems into independent modules.
+
+---
+
+# 4. THE 3D CHESS EXPERIENCE
+
+This is the main visual identity of the product.
+
+Build an extraordinary 3D chess experience.
+
+Do not make the game look like an ordinary flat chess website with 3D objects placed on top.
+
+The chessboard must feel like an actual physical battlefield, ceremonial arena or fantasy world.
+
+## 4.1 Three-dimensional chessboard
+
+Develop a fully interactive 3D chessboard with:
+
+- Accurate 8 × 8 square arrangement.
+- Realistic physical depth.
+- High-quality materials.
+- Shadows.
+- Ambient occlusion.
+- Reflections.
+- Environment lighting.
+- Realistic textures.
+- Adjustable camera.
+- Smooth camera movement.
+- Board rotation.
+- Board zoom.
+- Perspective adjustment.
+- Top-down view.
+- Cinematic perspective.
+- Isometric view.
+- Optional first-person inspection mode.
+- Automatic camera centering.
+- Selected-square highlighting.
+- Legal destination indicators.
+- Last-move indicators.
+- Check indicators.
+- Move arrows.
+- Captured-piece presentation.
+- Material advantage indicator.
+- Animated board transitions.
+
+Provide an optional 2D mode for devices that cannot comfortably render 3D.
+
+## 4.2 Cinematic chess battle environments
+
+Every board environment should feel like a distinct world.
+
+Create a collection of 50 different board environments, each with its own atmosphere, materials, lighting, background objects, environmental sounds and optional animations.
+
+The battlefield must never interfere with the correctness or readability of the chessboard.
+
+Include these 50 environments:
+
+1. Royal Medieval Kingdom.
+2. Crusader Fortress Battlefield.
+3. Ancient Roman Colosseum.
+4. Ancient Greek Temple.
+5. Egyptian Desert Kingdom.
+6. Pharaoh's Golden Palace.
+7. Viking Northern Battlefield.
+8. Japanese Samurai Castle.
+9. Imperial Chinese Palace.
+10. Persian Royal Garden.
+11. Arabian Desert Citadel.
+12. Celtic Forest Kingdom.
+13. Gothic Castle Ruins.
+14. Dragon Fortress.
+15. Frozen Northern Citadel.
+16. Volcanic Kingdom.
+17. Floating Sky Islands.
+18. Celestial Star Temple.
+19. Moon Surface Colony.
+20. Interstellar Space Station.
+21. Alien Planet.
+22. Cyberpunk Neon City.
+23. Futuristic Military Base.
+24. Abandoned Ancient City.
+25. Underwater Atlantis.
+26. Sunken Temple.
+27. Tropical Jungle Ruins.
+28. Ancient Mayan City.
+29. Aztec Pyramid.
+30. Himalayan Mountain Monastery.
+31. Cherry Blossom Garden.
+32. Enchanted Forest.
+33. Haunted Castle.
+34. Dark Academia Library.
+35. Golden Imperial Palace.
+36. Royal Chess Museum.
+37. Marble Royal Hall.
+38. Ancient Battlefield at Sunrise.
+39. Stormy Medieval Coast.
+40. Desert Oasis.
+41. Cretaceous Prehistoric World.
+42. Dinosaur Valley.
+43. Ancient Stonehenge.
+44. Crystal Cavern.
+45. Floating Cloud Kingdom.
+46. Sandstone Canyon.
+47. Golden Desert Temple.
+48. Snow-covered Mountain Fortress.
+49. Deep Ocean Kingdom.
+50. Legendary World Tree Arena.
+
+### Environmental animation
+
+Add optional ambient motion:
+
+- Clouds moving.
+- Flags waving.
+- Trees swaying.
+- Water flowing.
+- Torches burning.
+- Smoke drifting.
+- Rain.
+- Snowfall.
+- Falling leaves.
+- Birds flying.
+- Distant dragons flying.
+- Glowing magical particles.
+- Atmospheric dust.
+- Moving sunlight.
+- Day and night cycles.
+- Weather variations.
+
+Use historically inspired architecture and visually grounded environments. Avoid claiming that fictional battlefield scenes reproduce particular historical events.
+
+Keep battle visual effects stylized and non-graphic.
+
+### Environment customization
+
+Allow users to:
+
+- Select their preferred environment.
+- Preview the environment.
+- Rotate the camera.
+- Adjust brightness.
+- Select lighting presets.
+- Toggle ambient effects.
+- Toggle weather.
+- Adjust environmental sound.
+- Enable performance mode.
+- Enable cinematic mode.
+- Save environment preferences.
+
+---
+
+# 5. THE 50 EXCLUSIVE 3D CHESS PIECE COLLECTIONS
+
+This is one of the most important features.
+
+Create at least 50 complete, high-quality chess piece collections.
+
+Each collection must include six different chess roles:
+
+- King.
+- Queen.
+- Rook.
+- Bishop.
+- Knight.
+- Pawn.
+
+Every collection must include distinct White and Black designs.
+
+That means every collection contains 12 visual piece models, not just six recolored copies.
+
+Target at least 600 distinct piece model variants across the 50 collections.
+
+Each model must be identifiable at ordinary gameplay camera distances.
+
+## 5.1 The 50 piece collections
+
+1. Royal Classic.
+2. Medieval Knights.
+3. Crusader Warriors.
+4. Roman Legion.
+5. Greek Gods.
+6. Egyptian Pharaohs.
+7. Viking Warriors.
+8. Japanese Samurai.
+9. Chinese Imperial Dynasty.
+10. Persian Royal Army.
+11. Arabian Warriors.
+12. Celtic Guardians.
+13. Gothic Kings.
+14. Dragon Lords.
+15. Ice Kingdom.
+16. Fire Kingdom.
+17. Dark Fantasy.
+18. Celestial Guardians.
+19. Angelic Army.
+20. Demonic Army.
+21. Galactic Empire.
+22. Space Marines.
+23. Cybernetic Warriors.
+24. Robotic Army.
+25. Alien Civilization.
+26. Atlantis Guardians.
+27. Oceanic Kingdom.
+28. Jungle Guardians.
+29. Ancient Mayan Warriors.
+30. Aztec Empire.
+31. Himalayan Guardians.
+32. Golden Dynasty.
+33. Silver Dynasty.
+34. Diamond Kingdom.
+35. Emerald Kingdom.
+36. Crystal Warriors.
+37. Wooden Heritage.
+38. Marble Sculptures.
+39. Obsidian Collection.
+40. Bronze Age.
+41. Steampunk Kingdom.
+42. Clockwork Army.
+43. Royal Chess Legends.
+44. Samurai Spirits.
+45. Shadow Assassins.
+46. Elemental Warriors.
+47. Mythical Beasts.
+48. Prehistoric Guardians.
+49. Quantum Future.
+50. Eternal Champions.
+
+## 5.2 Individual model requirements
+
+Every piece must be modeled individually, with different proportions and details depending on its role.
+
+The King should have a visually prominent crown, royal clothing and commanding appearance.
+
+The Queen should have a distinct silhouette and elaborate details.
+
+The Rook should look like an actual tower, fortress or defensive structure.
+
+The Bishop should have its own unique design, not just a recolored King.
+
+The Knight should have a distinctive mounted or horse-inspired design.
+
+The Pawn should have an individual identity and clearly smaller stature.
+
+White and Black designs should have contrasting materials, colors, silhouettes and surface details.
+
+Use premium-quality 3D models and textures.
+
+## 5.3 Unique animations for every piece
+
+Every piece must have animations appropriate to its own identity.
+
+Do not assign the same animation to all six piece types.
+
+Create individual animation rigs and animation states.
+
+### King animations
+
+- Idle breathing.
+- Royal stance.
+- Selection animation.
+- Forward movement.
+- Backward movement.
+- Side movement.
+- Capture animation.
+- Check reaction.
+- Castling animation.
+- Checkmate defeat animation.
+- Victory celebration.
+- Draw animation.
+
+### Queen animations
+
+- Elegant idle animation.
+- Royal movement.
+- Fast sliding or gliding animation.
+- Capture attack animation.
+- Selection glow.
+- Victory animation.
+- Checkmate animation.
+- Unique victory effects.
+
+### Rook animations
+
+- Fortress idle animation.
+- Tower rotation.
+- Heavy movement.
+- Impact animation.
+- Capture animation.
+- Defensive animation.
+- Destruction effect.
+- Victory presentation.
+
+### Bishop animations
+
+- Staff or weapon idle animation.
+- Mystical energy effects.
+- Diagonal movement animation.
+- Capture animation.
+- Special aura.
+- Victory animation.
+- Checkmate animation.
+
+### Knight animations
+
+- Horse idle animation.
+- Head movement.
+- Foot movement.
+- Unique L-shaped movement.
+- Jump animation.
+- Capture animation.
+- Landing effect.
+- Victory animation.
+
+### Pawn animations
+
+- Individual idle animation.
+- Walking animation.
+- Selection reaction.
+- Capture animation.
+- Promotion transformation.
+- Victory animation.
+
+## 5.4 Shared animation library
+
+Every piece must also support:
+
+- Initial appearance animation.
+- Hover animation.
+- Selection animation.
+- Legal destination animation.
+- Move animation.
+- Capture animation.
+- Check animation.
+- Checkmate animation.
+- Castling animation when applicable.
+- Promotion animation.
+- Draw presentation.
+- Undo movement.
+- Game start celebration.
+- Game end celebration.
+- Skin change transition.
+
+Animations must not alter chess rules.
+
+For competitive games, provide a setting to reduce or disable animations.
+
+Do not delay the opponent's clock because a cosmetic animation is playing.
+
+---
+
+# 6. CINEMATIC MOVE PRESENTATION
+
+Make chess moves feel satisfying without compromising the game.
+
+Create different animation presentations based on the move type.
+
+Examples:
+
+- A Knight performs a jump.
+- A Rook moves with a heavy mechanical animation.
+- A Queen has an elegant movement animation.
+- A Bishop glides diagonally with an optional magical trail.
+- A Pawn walks forward.
+- Promotion triggers a visual transformation.
+- Castling presents the King and Rook moving together.
+- A check triggers a brief board-wide visual warning.
+- Checkmate triggers an appropriate victory presentation.
+- A captured piece uses a disappearance or retreat animation.
+
+Create configurable animation intensity.
+
+Offer:
+
+1. Competitive Mode — minimal animation.
+2. Classic Mode — moderate animation.
+3. Cinematic Mode — enhanced 3D animation.
+4. Spectator Mode — full visual presentation.
+
+No animation may change the time, order, legality or result of a move.
+
+---
+
+# 7. COMPLETE CHESS GAME ENGINE
+
+Implement the complete international standard rules of chess.
+
+Required functionality:
+
+- Standard starting position.
+- Legal piece movement.
+- Check.
+- Checkmate.
+- Stalemate.
+- Castling on both sides.
+- En passant.
+- Pawn promotion.
+- All promotion choices.
+- Underpromotion.
+- Draw by agreement.
+- Threefold repetition claims.
+- Fifty-move rule claims.
+- Seventy-five-move automatic draw.
+- Fivefold repetition.
+- Insufficient material.
+- Resignation.
+- Timeout results.
+- Illegal move rejection.
+- Game over detection.
+- Move history.
+- Full algebraic notation.
+- PGN export.
+- FEN import and export.
+- Undo and redo where the mode permits.
+- Board orientation.
+- Move clocks.
+- Increment support.
+- Tournament result validation.
+
+All chess rules must be implemented using a trusted rules engine or thoroughly tested equivalent.
+
+Server-side validation must be authoritative.
+
+Never trust client-side move validation for competitive games.
+
+The same game state must power the board, notation, clock, move history, analysis and displayed result.
+
+---
+
+# 8. COMPLETE MULTIPLAYER PLAY SYSTEM
+
+Create a full multiplayer infrastructure.
+
+### Game modes
+
+- Rated games.
+- Unrated games.
+- Casual games.
+- Rapid.
+- Blitz.
+- Bullet.
+- Daily Chess.
+- Custom time controls.
+- Friend challenges.
+- Private games.
+- Public games.
+- Bot games.
+- Local two-player games.
+- Chess variants.
+- Rematches.
+- Tournament games.
+
+### Matchmaking
+
+Implement:
+
+- Find an opponent.
+- Automatic pairing.
+- Rating-based matchmaking.
+- Time-control selection.
+- Opponent availability.
+- Search cancellation.
+- Challenge invitations.
+- Private challenge links.
+- Automatic game creation.
+- Reconnection support.
+- Disconnection handling.
+- Server-side game synchronization.
+
+### Real-time gameplay
+
+Use WebSockets or an equally reliable real-time system.
+
+Include:
+
+- Live board synchronization.
+- Live clocks.
+- Move validation.
+- Move broadcasts.
+- Opponent connection state.
+- Reconnection.
+- Game result synchronization.
+- Resignation.
+- Draw offers.
+- Draw acceptance or rejection.
+- Rematch invitations.
+- Chat where enabled.
+- Timeout handling.
+- Server-authoritative game results.
+
+Prevent duplicate moves, out-of-order updates, clock manipulation and conflicting game states.
+
+### Time controls
+
+Support preset and custom controls, including:
+
+- Bullet.
+- Blitz.
+- Rapid.
+- Classical.
+- Custom clock settings.
+- Increment.
+- Delay where appropriate.
+- Daily move deadlines.
+
+Provide a separate rating for each appropriate time-control category and variant.
+
+---
+
+# 9. DAILY CHESS SYSTEM
+
+Create a complete asynchronous chess system.
+
+Include:
+
+- Multiple simultaneous games.
+- Several days per move.
+- Move deadlines.
+- Notification reminders.
+- Vacation settings.
+- Automatic timeout handling.
+- Resignation.
+- Draw requests.
+- Game history.
+- Daily tournament entry.
+- Long-term game archive.
+- Opponent information.
+- Daily Chess rating.
+- Move notifications.
+- Reconnection and game continuation.
+
+---
+
+# 10. COMPUTER BOTS AND AI OPPONENTS
+
+Create a library of computer opponents.
+
+Support:
+
+- Beginner bots.
+- Intermediate bots.
+- Advanced bots.
+- Expert bots.
+- Grandmaster-strength engine opponents.
+- Different playing personalities.
+- Aggressive bots.
+- Defensive bots.
+- Positional bots.
+- Tactical bots.
+- Randomized beginner-friendly bots.
+- Custom strength settings where appropriate.
+
+Each bot should have:
+
+- A unique identity.
+- Avatar.
+- Description.
+- Approximate playing strength.
+- Personality.
+- Difficulty level.
+- Game statistics.
+- Play history.
+- Optional commentary.
+- Distinct profile presentation.
+
+Create bot progression challenges.
+
+Implement undo and coaching assistance only in appropriate casual practice modes.
+
+Use Stockfish or another properly licensed engine for bot calculations.
+
+Do not represent a fixed-strength bot as an actual person.
+
+---
+
+# 11. CHESS VARIANTS
+
+Create separate playable rulesets.
+
+Include:
+
+1. Standard Chess.
+2. Chess960.
+3. Four Player Chess.
+4. Bughouse.
+5. Crazyhouse.
+6. Duck Chess.
+7. King of the Hill.
+8. Three-Check Chess.
+9. Atomic Chess.
+10. Fog of War.
+11. Horde Chess.
+12. Giveaway Chess.
+13. Blindfold Chess.
+14. Capture Anything.
+15. No Castling.
+16. Chaturanga.
+17. Chaturaji.
+18. Custom Chess Variants.
+
+Every variant must have:
+
+- Correct rules.
+- Separate game validation.
+- Suitable board presentation.
+- Separate matchmaking where needed.
+- Game history.
+- Ratings where appropriate.
+- Custom rules description.
+- Practice support.
+
+Do not merely change the visual board while retaining standard chess rules for a different variant.
+
+---
+
+# 12. COMPLETE CHESS PUZZLE ECOSYSTEM
+
+Build a full puzzle platform.
+
+### Rated puzzles
+
+- Interactive puzzle solving.
+- Puzzle rating.
+- Adaptive difficulty.
+- Puzzle themes.
+- Move validation.
+- Hint system.
+- Correct and incorrect answer feedback.
+- Rating updates.
+- Statistics.
+- Puzzle history.
+- Time tracking.
+- Puzzle progress.
+- Retry incorrect puzzles.
+
+### Puzzle Rush
+
+Create:
+
+- Three-minute mode.
+- Five-minute mode.
+- Survival mode.
+- Live score.
+- Personal records.
+- Daily performance.
+- Puzzle history.
+- Session review.
+- Friends' scores.
+- Leaderboards.
+
+### Puzzle Battle
+
+Create competitive real-time puzzle solving.
+
+Include:
+
+- Automatic matchmaking.
+- Live opponent scores.
+- Three-minute rounds.
+- Correct answer tracking.
+- Mistake limits.
+- Win/loss results.
+- Rating progression.
+- Battle history.
+
+### Daily Puzzle
+
+- New daily puzzle.
+- Shared daily challenge.
+- Daily streak.
+- Puzzle archive.
+- Hints.
+- Completion tracking.
+- Personal records.
+- Comments.
+- Sharing.
+- Daily reset.
+
+### Custom Puzzles
+
+Allow:
+
+- Theme selection.
+- Difficulty selection.
+- Rating selection.
+- Unrated practice.
+- Custom positions.
+- Imported PGN/FEN puzzles.
+- Puzzle creation.
+- Personal puzzle collections.
+- Private puzzle sets.
+
+Include themes such as:
+
+- Fork.
+- Pin.
+- Skewer.
+- Discovered attack.
+- Double check.
+- Back-rank mate.
+- Checkmate in one.
+- Checkmate in two.
+- Checkmate in three.
+- Deflection.
+- Attraction.
+- Overloading.
+- Clearance.
+- Sacrifice.
+- Trapping pieces.
+- Endgame tactics.
+- Defensive moves.
+- Zwischenzug.
+
+Build a reliable puzzle database with validated solutions.
+
+Do not fabricate puzzle solutions.
+
+---
+
+# 13. COMPLETE LEARNING ACADEMY
+
+Create a structured chess education platform.
+
+### Learn Path
+
+Organize learning into:
+
+1. New to Chess.
+2. Beginner.
+3. Intermediate.
+4. Advanced.
+
+Each level must contain courses, lessons, interactive exercises and assessments.
+
+### Lessons
+
+Support:
+
+- Interactive chessboard.
+- Written explanations.
+- Video lessons.
+- Step-by-step move demonstrations.
+- Coach commentary.
+- Hints.
+- Practice positions.
+- Assessment questions.
+- Lesson completion.
+- Progress tracking.
+- Course unlocking.
+- Learning achievements.
+
+### Learning library
+
+Include:
+
+- Opening lessons.
+- Tactical lessons.
+- Positional strategy.
+- Middlegame.
+- Endgame.
+- Checkmate patterns.
+- Defensive techniques.
+- Historical games.
+- Famous players.
+- Advanced chess theory.
+- Chess notation.
+- Board vision.
+
+### Chess Coach
+
+Create a personalized virtual Coach.
+
+The Coach must:
+
+- Explain chess rules.
+- Explain moves.
+- Explain mistakes.
+- Provide lesson feedback.
+- Suggest learning topics.
+- Explain tactical concepts.
+- Give post-game explanations.
+- Answer educational chess questions.
+- Support voice explanations.
+- Track learning progress.
+
+In rated live games, do not supply move suggestions or engine assistance to a player while the opponent is playing.
+
+Keep AI assistance available for permitted learning, bot and post-game analysis situations.
+
+---
+
+# 14. GAME REVIEW AND ANALYSIS STUDIO
+
+Create a professional chess analysis system.
+
+### Game Review
+
+Automatically review eligible completed games.
+
+Show:
+
+- Overall accuracy.
+- Move-by-move evaluation.
+- Evaluation graph.
+- Best moves.
+- Excellent moves.
+- Good moves.
+- Book moves.
+- Great moves.
+- Brilliant moves.
+- Tricky moves.
+- Inaccuracies.
+- Mistakes.
+- Blunders.
+- Missed opportunities.
+- Critical positions.
+- Opening performance.
+- Middlegame performance.
+- Endgame performance.
+- Coach explanations.
+
+### Self Analysis
+
+Provide a full analysis board with:
+
+- Engine evaluation.
+- Best move.
+- Alternative lines.
+- Variation exploration.
+- Multiple principal variations.
+- Evaluation bar.
+- Move navigation.
+- Move annotations.
+- Board arrows.
+- Square highlighting.
+- Comments.
+- Alternative move trees.
+- Custom positions.
+- FEN import.
+- PGN import.
+
+### Chess engines
+
+Support:
+
+- Stockfish.
+- Komodo where licensing and integration permit.
+- Cloud analysis.
+- Local engine analysis.
+- Adjustable engine depth.
+- Engine variations.
+- Best-line display.
+
+### Endgame Tablebase
+
+Integrate a legally available tablebase service or dataset supporting applicable positions with up to seven pieces.
+
+Display:
+
+- Win.
+- Draw.
+- Loss.
+- Best continuation.
+- Endgame evaluation.
+
+### Analysis export
+
+Allow players to export annotated games and analysis using PGN.
+
+---
+
+# 15. PLAYER STATISTICS AND PERFORMANCE DASHBOARD
+
+Build an advanced statistical dashboard.
+
+Display:
+
+- Current rating.
+- Peak rating.
+- Rating progression.
+- Rapid rating.
+- Blitz rating.
+- Bullet rating.
+- Daily Chess rating.
+- Variant ratings.
+- Puzzle rating.
+- Number of games played.
+- Wins.
+- Losses.
+- Draws.
+- Win percentage.
+- Loss percentage.
+- Accuracy.
+- Opening statistics.
+- Color-based performance.
+- Opponent strength.
+- Performance history.
+- Tournament results.
+- Puzzle history.
+- Personal records.
+
+### Advanced statistics
+
+Include:
+
+- Performance over time.
+- Rating graphs.
+- Win-rate graphs.
+- Accuracy graphs.
+- Opening comparisons.
+- Performance as White.
+- Performance as Black.
+- Average opponent rating.
+- Results against rating ranges.
+- Time-control comparisons.
+- Puzzle-solving accuracy.
+- Improvement trends.
+
+Build filters for time periods, chess formats and game types.
+
+Provide a clean analytical dashboard with readable graphs and downloadable statistics.
+
+---
+
+# 16. OPENING EXPLORER
+
+Develop a complete opening study tool.
+
+Include:
+
+- Opening tree navigation.
+- Popular move statistics.
+- Move frequency.
+- Win percentage.
+- Draw percentage.
+- Loss percentage.
+- Master-level games.
+- Personal game data.
+- Engine evaluations.
+- Opening names.
+- ECO codes.
+- Variations.
+- Position navigation.
+- Move history.
+- Import and export.
+
+Create a professional interactive opening board.
+
+Support opening study and preparation without providing unfair assistance during rated live games.
+
+---
+
+# 17. GAME EXPLORER
+
+Create a searchable chess database.
+
+Support:
+
+- Master games.
+- User's own games.
+- Individual player games.
+- Opening positions.
+- Search by player.
+- Search by opening.
+- Search by date.
+- Search by rating.
+- Search by result.
+- Search by tournament.
+- Search by move.
+- Browse game history.
+- Replay games.
+- Open games in Analysis.
+- Save games to collections.
+
+Do not present invented database records as historical master games.
+
+---
+
+# 18. TRAINING TOOLS
+
+Create dedicated practice modules.
+
+### Endgame training
+
+- King and pawn endings.
+- Rook endings.
+- Queen endings.
+- Minor-piece endings.
+- Basic checkmates.
+- Advanced endgames.
+- Practice against bots.
+
+### Opening practice
+
+- Select an opening.
+- Select a starting position.
+- Play against an engine.
+- Compare your choices with known lines.
+- Review opening mistakes.
+
+### Master Games
+
+- Replay famous chess games.
+- Browse annotated games.
+- Study grandmaster decisions.
+- Practice from historical positions.
+- Compare your moves with the actual continuation.
+
+### Vision Trainer
+
+- Board recognition.
+- Square identification.
+- Piece recognition.
+- Coordinate practice.
+- Chess notation practice.
+
+### Solo Chess
+
+Create puzzle-based piece-capturing challenges with different levels.
+
+### Drills
+
+Include custom training drills for tactical, positional and endgame skills.
+
+Track progress across every practice module.
+
+---
+
+# 19. TOURNAMENT SYSTEM
+
+Create a professional tournament ecosystem.
+
+### Tournament formats
+
+- Arena.
+- Swiss.
+- Round Robin.
+- Knockout.
+- Daily.
+- Club tournaments.
+- Team competitions.
+- Private tournaments.
+- Special events.
+
+### Arena tournaments
+
+- Start and end times.
+- Automatic pairing.
+- Live scores.
+- Winning streaks.
+- Leaderboards.
+- Tournament points.
+- Final standings.
+
+### Swiss tournaments
+
+- Fixed rounds.
+- Pairing generation.
+- Match results.
+- Score calculation.
+- Tie-breaking.
+- Final rankings.
+
+### Tournament management
+
+- Create tournament.
+- Configure time controls.
+- Select rated or casual formats.
+- Set participant limits.
+- Set start time.
+- Invite players.
+- Join and withdraw.
+- View participants.
+- View pairings.
+- View results.
+- View standings.
+- Award medals.
+- Review previous tournaments.
+
+### Simultaneous exhibitions
+
+Allow authorized hosts to play multiple opponents simultaneously.
+
+### Leagues
+
+Build a progression system with original league names, promotion and demotion rules, and performance-based advancement.
+
+---
+
+# 20. CLUBS AND COMMUNITY GROUPS
+
+Create fully functional chess clubs.
+
+Features:
+
+- Create club.
+- Club name.
+- Club logo.
+- Club description.
+- Club banner.
+- Public/private club settings.
+- Member invitations.
+- Member approvals.
+- Club roles.
+- Club administrators.
+- Club moderators.
+- Member directory.
+- Club chat.
+- Club forums.
+- Club announcements.
+- Club events.
+- Club tournaments.
+- Club leaderboards.
+- Club activity.
+- Inter-club matches.
+- Vote Chess.
+
+### Vote Chess
+
+Allow club members to vote on their team's next move.
+
+Include voting deadlines, vote visibility settings, leader controls and move submission according to the game rules.
+
+---
+
+# 21. SOCIAL NETWORK
+
+Build a complete social layer.
+
+### Player profiles
+
+Every player must have:
+
+- Unique username.
+- Avatar.
+- Profile cover.
+- Biography.
+- Country field if voluntarily supplied.
+- Chess ratings.
+- Puzzle rating.
+- Statistics.
+- Games.
+- Achievements.
+- Tournament medals.
+- Public collections.
+- Activity.
+- Friends.
+- Followers.
+
+### Social connections
+
+- Add friends.
+- Follow players.
+- Unfollow players.
+- Remove friends.
+- Search members.
+- Play friends.
+- Compare ratings.
+- See public activity.
+
+### Direct messages
+
+Build a secure inbox with:
+
+- One-to-one messages.
+- Message history.
+- Read states.
+- Unread counters.
+- Message requests.
+- Blocking.
+- Reporting.
+- Privacy controls.
+
+### Live chat
+
+Support in-game and community chat where enabled.
+
+Include moderation and anti-spam controls.
+
+### Forums
+
+Allow users to:
+
+- Create discussions.
+- Reply.
+- Quote responses.
+- Edit posts.
+- Delete their own posts.
+- Search discussions.
+- Follow topics.
+- Report inappropriate content.
+
+### Blogging platform
+
+Allow users to create chess blogs with:
+
+- Text editor.
+- Images they have rights to use.
+- Chess diagrams.
+- PGN positions.
+- Comments.
+- Reactions.
+- Sharing.
+- Public/private visibility.
+
+### Activity Feed
+
+Create a feed containing:
+
+- Friends' activity.
+- Followed users' posts.
+- New games where visibility permits.
+- Puzzle milestones.
+- Achievements.
+- Tournament results.
+- Articles.
+- Blog posts.
+- Club activity.
+- Community announcements.
+
+Allow members to publish posts, react, comment, share and control visibility.
+
+---
+
+# 22. WATCH, LIVE BROADCASTS AND MEDIA
+
+Build a dedicated chess media center.
+
+### Live broadcasts
+
+- Live chessboards.
+- Real-time move updates.
+- Tournament standings.
+- Player information.
+- Engine evaluation where appropriate.
+- Event schedules.
+- Match results.
+- Multiple simultaneous games.
+- Game navigation.
+- Spectator mode.
+
+### Chess news
+
+Provide sections for:
+
+- Major tournaments.
+- World championships.
+- Chess announcements.
+- Professional players.
+- Chess education.
+- Historical games.
+- Chess developments.
+
+### Chess TV
+
+Create a live and on-demand media section.
+
+Support:
+
+- Video streams.
+- Broadcast schedules.
+- Featured events.
+- Recorded matches.
+- Commentary.
+- Streamer profiles.
+- Video categories.
+
+Use authorized video sources and properly licensed media.
+
+### Computer Chess Championship
+
+Create an optional engine-versus-engine competition section, with automated matches, standings, move playback and engine information.
+
+---
+
+# 23. GAME ARCHIVE AND COLLECTIONS
+
+Every player must have access to a well-organized game archive.
+
+Include:
+
+- Past games.
+- Searchable game history.
+- Filters.
+- Move replay.
+- Game results.
+- Game review links.
+- Game sharing.
+- PGN downloads.
+- Individual game export.
+- Multiple game export.
+
+### Game Collections
+
+Allow members to:
+
+- Create collections.
+- Name collections.
+- Add descriptions.
+- Keep private collections.
+- Publish public collections.
+- Add chess games.
+- Add analysis positions.
+- Organize opening studies.
+- Share collections.
+- Invite contributors.
+- Assign Viewer permissions.
+- Assign Editor permissions.
+- Bookmark public collections.
+- Discover community collections.
+
+Include PGN import, PGN export and FEN position loading.
+
+---
+
+# 24. AWARDS, ACHIEVEMENTS AND PROGRESSION
+
+Create an achievement system.
+
+Include:
+
+- Game achievements.
+- Puzzle achievements.
+- Daily streaks.
+- Tournament medals.
+- Learning milestones.
+- Rating milestones.
+- Special event rewards.
+- League progression.
+- Profile badges.
+- Custom profile flair.
+- Collection milestones.
+- Challenge completion.
+
+Create achievement notifications and an organized rewards page.
+
+Ensure achievements are based on verified events rather than fabricated activity.
+
+---
+
+# 25. THE COSMETIC STORE
+
+Create a dedicated marketplace for visual customizations.
+
+This must be a major part of the 3D experience.
+
+### Store categories
+
+1. Chess Piece Collections.
+2. Chessboard Environments.
+3. Backgrounds.
+4. Piece Animations.
+5. Ambient Effects.
+6. Victory Animations.
+7. Move Effects.
+8. Board Materials.
+9. Avatars.
+10. Profile Decorations.
+11. Sound Packs.
+12. Special Seasonal Cosmetics.
+
+### Required initial inventory
+
+- At least 50 complete chess piece collections.
+- At least 50 chessboard environments.
+- Multiple animation styles.
+- Multiple sound styles.
+- Multiple profile decorations.
+
+### Store functionality
+
+- Item catalog.
+- Item previews.
+- 3D model inspection.
+- Rotate models.
+- Zoom.
+- Compare colors.
+- Preview White and Black variants.
+- Preview board materials.
+- Preview animations.
+- Purchase interface.
+- Owned-item collection.
+- Wishlist.
+- Equipped items.
+- Purchase history.
+- Search.
+- Category filters.
+- Featured collections.
+- Seasonal collections.
+- New releases.
+- Free cosmetics.
+- Earnable cosmetics.
+
+### Cosmetic equipment
+
+Allow users to equip:
+
+- White piece design.
+- Black piece design.
+- Board environment.
+- Move animation.
+- Capture effect.
+- Victory animation.
+- Sound pack.
+- Background.
+
+The equipped cosmetics must synchronize across the player's account where supported.
+
+### Fair monetization
+
+Cosmetics must never affect:
+
+- Piece movement.
+- Piece strength.
+- Time controls.
+- Matchmaking fairness.
+- Engine strength.
+- Tournament results.
+
+Show clear prices and purchase confirmations.
+
+Use direct purchases rather than gambling or randomized paid loot boxes.
+
+For prototypes, implement a clearly labeled simulated checkout. Enable real payments only through a secure, compliant payment provider, using server-side validation and required age and parental-consent safeguards.
+
+Never store payment card information directly.
+
+---
+
+# 26. CUSTOMIZATION AND PERSONAL SETTINGS
+
+Create a detailed settings center.
+
+### Board and pieces
+
+- Board theme.
+- Piece set.
+- Piece size.
+- Camera settings.
+- Board position.
+- Board orientation.
+- Board animations.
+- Move animations.
+- Capture animations.
+- Background.
+
+### Audio
+
+- Master volume.
+- Piece movement sounds.
+- Capture sounds.
+- Clock sounds.
+- Notifications.
+- Environmental audio.
+- Music.
+- Voice coach.
+- Individual effect controls.
+
+### Visual settings
+
+- Light mode.
+- Dark mode.
+- Interface scale.
+- Graphics quality.
+- Texture quality.
+- Shadow quality.
+- Anti-aliasing.
+- Frame rate limit.
+- Reduced motion.
+- Performance mode.
+- Cinematic mode.
+
+### Gameplay settings
+
+- Premoves.
+- Auto-queen.
+- Show legal moves.
+- Show last move.
+- Show coordinates.
+- Show ratings.
+- Show material count.
+- Confirm resignation.
+- Confirm draw offers.
+- Board orientation preferences.
+
+### Accessibility
+
+- High contrast.
+- Colorblind-friendly board themes.
+- Screen-reader labels.
+- Keyboard navigation.
+- Reduced animation.
+- Adjustable text.
+- Audio assistance.
+- Alternative visual move indicators.
+
+---
+
+# 27. CLASSROOM AND TEACHING SYSTEM
+
+Create a complete teaching environment.
+
+Allow instructors to:
+
+- Create classrooms.
+- Invite students.
+- Manage students.
+- Create lessons.
+- Present a shared board.
+- Demonstrate moves.
+- Set custom positions.
+- Display annotations.
+- Run exercises.
+- Conduct live teaching.
+- Review student games.
+- Track student progress.
+- Manage groups.
+- Control classroom permissions.
+
+Support audio/video integrations where technically available and configured.
+
+Include privacy and safeguarding controls.
+
+---
+
+# 28. USER ACCOUNTS AND AUTHENTICATION
+
+Implement a secure account system.
+
+### Authentication
+
+- Registration.
+- Login.
+- Logout.
+- Email verification.
+- Password reset.
+- Secure sessions.
+- Optional OAuth login.
+- Account deletion.
+- Profile creation.
+- Username availability checks.
+
+### User dashboard
+
+Display:
+
+- Recently played games.
+- Favorite modes.
+- Ratings.
+- Puzzles.
+- Lessons.
+- Friends.
+- Activity.
+- Collections.
+- Current tournaments.
+- Personal achievements.
+- Notifications.
+
+### Notification center
+
+Support:
+
+- Game invitations.
+- Opponent moves in Daily Chess.
+- Friend requests.
+- Tournament invitations.
+- Tournament updates.
+- New messages.
+- Club announcements.
+- Puzzle reminders.
+- Lesson reminders.
+- Achievements.
+- System notices.
+
+Give users control over their notification settings.
+
+---
+
+# 29. FAIR PLAY AND SECURITY
+
+Build a serious competitive integrity system.
+
+Include:
+
+- Server-side move verification.
+- Clock verification.
+- Suspicious activity detection.
+- Account security.
+- Rate limiting.
+- Login protection.
+- Abuse reporting.
+- Chat moderation.
+- Bot detection.
+- Tournament integrity.
+- Anti-spam controls.
+- Duplicate account risk review.
+- Secure data permissions.
+
+Implement Fair Play policies prohibiting outside engine assistance in rated live games.
+
+AI and engine assistance must be disabled or appropriately restricted during competitive play.
+
+Use careful moderation and human-review/appeal procedures for consequential account restrictions.
+
+Never accuse a player solely on the basis of an unreviewed automated score.
+
+---
+
+# 30. SEARCH AND DISCOVERY
+
+Build platform-wide search.
+
+Search for:
+
+- Players.
+- Clubs.
+- Tournaments.
+- Games.
+- Chess openings.
+- Articles.
+- Videos.
+- Forums.
+- Collections.
+- Streamers.
+- Coaches.
+- Lessons.
+- Events.
+- Chess positions.
+
+Include filters, relevant results, empty states and pagination.
+
+---
+
+# 31. LEADERBOARDS
+
+Create multiple leaderboard categories:
+
+- Global players.
+- Country rankings.
+- Friends.
+- Clubs.
+- Rapid.
+- Blitz.
+- Bullet.
+- Daily Chess.
+- Variants.
+- Puzzles.
+- Puzzle Rush.
+- Puzzle Battle.
+- Tournaments.
+- Seasonal events.
+
+Display verified ratings and explain ranking rules.
+
+---
+
+# 32. MEMBERSHIP AND BUSINESS MODEL
+
+Create an original membership system with:
+
+1. Free.
+2. Silver.
+3. Gold.
+4. Elite.
+
+Do not copy another company's branding or exact subscription names.
+
+Build an understandable comparison page.
+
+The free membership should support real online chess and a meaningful learning experience.
+
+Premium memberships can offer greater training allowances, expanded statistics, additional analysis, more coaching and exclusive cosmetic benefits.
+
+The store and membership systems must remain separate.
+
+Avoid pay-to-win advantages.
+
+Implement:
+
+- Subscription management.
+- Upgrade.
+- Downgrade.
+- Cancellation.
+- Billing history.
+- Renewal information.
+- Secure payment-provider integration.
+- Regional currency support where available.
+- Purchase receipts.
+- Refund support according to applicable provider rules.
+
+Use development/test payment mode until real payment configuration is supplied.
+
+---
+
+# 33. MOBILE EXPERIENCE
+
+The mobile experience must not be an afterthought.
+
+Include:
+
+- Responsive 3D board.
+- Touch-friendly movement.
+- Tap-to-move.
+- Drag-and-drop.
+- Touch camera controls.
+- Mobile navigation.
+- Mobile notifications.
+- Portrait mode.
+- Landscape mode.
+- Adaptive layout.
+- Low-power graphics settings.
+- Safe-area support.
+- Mobile-specific controls.
+
+Support an installable Progressive Web App where appropriate.
+
+Provide an optimized 2D board for low-performance phones.
+
+---
+
+# 34. PERFORMANCE AND TECHNICAL QUALITY
+
+A visually impressive website that takes several minutes to load is unacceptable.
+
+Optimize for:
+
+- Fast initial rendering.
+- Lazy loading.
+- Compressed models.
+- Optimized textures.
+- Level of detail.
+- Texture atlases.
+- Instanced rendering where appropriate.
+- Efficient lighting.
+- GPU usage.
+- Memory management.
+- Cached assets.
+- Network efficiency.
+- Code splitting.
+- Mobile responsiveness.
+
+Do not load all 50 piece sets and 50 environments simultaneously.
+
+Load only currently required assets and preload likely selections.
+
+Maintain a usable frame rate on supported low-end devices through graphics quality settings.
+
+The chessboard must remain responsive even during intensive 3D animations.
+
+---
+
+# 35. DATA STRUCTURE AND BACKEND MODULES
+
+Design separate database entities for:
+
+- Users.
+- Profiles.
+- Sessions.
+- User settings.
+- Friends.
+- Followers.
+- Blocks.
+- Games.
+- Game moves.
+- Chess positions.
+- Ratings.
+- Rating history.
+- Variants.
+- Bots.
+- Tournaments.
+- Tournament rounds.
+- Tournament pairings.
+- Tournament participants.
+- Clubs.
+- Club memberships.
+- Club roles.
+- Club games.
+- Puzzle sets.
+- Puzzles.
+- Puzzle attempts.
+- Learning courses.
+- Lessons.
+- Lesson progress.
+- Game analysis.
+- Engine evaluations.
+- Collections.
+- Collection items.
+- Messages.
+- Notifications.
+- Posts.
+- Comments.
+- Reactions.
+- Blog entries.
+- Achievements.
+- Cosmetic inventories.
+- Store items.
+- Purchases.
+- Subscriptions.
+- Reports.
+- Moderation actions.
+
+Use proper indexing, access controls, ownership rules and database constraints.
+
+Keep user profile data separate from sensitive authentication information.
+
+Implement database backup and recovery planning.
+
+---
+
+# 36. DESIGN AND USER INTERFACE
+
+The interface must feel premium, modern and original.
+
+Avoid a childish appearance.
+
+Avoid a generic AI-generated dashboard.
+
+Use a carefully designed visual identity.
+
+### Main navigation
+
+Create clear navigation for:
+
+- Home.
+- Play.
+- Puzzles.
+- Learn.
+- Analysis.
+- Training.
+- Tournaments.
+- Watch.
+- Community.
+- Clubs.
+- Store.
+- Profile.
+
+### Home dashboard
+
+Include:
+
+- Welcome section.
+- Play Chess button.
+- Quick matchmaking.
+- Continue Daily Chess.
+- Daily Puzzle.
+- Learning progress.
+- Recent games.
+- Rating summary.
+- Upcoming tournaments.
+- Friend activity.
+- Recommended training.
+
+### Game screen
+
+The chessboard must receive the highest visual priority.
+
+Include:
+
+- 3D board.
+- Opponent profile.
+- Player profile.
+- Clock.
+- Move history.
+- Captured pieces.
+- Draw controls.
+- Resign button.
+- Chat where enabled.
+- Board settings.
+- Camera settings.
+- Game status.
+
+Do not clutter the board with unnecessary menus.
+
+### Mobile navigation
+
+Use an accessible bottom navigation or other suitable mobile navigation design.
+
+---
+
+# 37. AUDIO DESIGN
+
+Create an original audio system.
+
+Include:
+
+- Ambient battlefield sounds.
+- Soft environment music.
+- Piece movement sounds.
+- Capture sounds.
+- Check notification.
+- Checkmate presentation.
+- Clock ticking.
+- Clock low-time warning.
+- Game start.
+- Victory.
+- Draw.
+- Defeat.
+- Puzzle completion.
+- Tournament notifications.
+- Interface sounds.
+
+Each board environment may have its own optional sound atmosphere.
+
+Allow all sounds to be individually controlled or muted.
+
+Use licensed or original audio assets.
+
+---
+
+# 38. TESTING AND QUALITY ASSURANCE
+
+Do not consider the project finished because the homepage renders.
+
+Test the complete application.
+
+### Chess testing
+
+Test:
+
+- All legal piece movements.
+- Illegal movement rejection.
+- Castling.
+- En passant.
+- Promotion.
+- Underpromotion.
+- Check.
+- Checkmate.
+- Stalemate.
+- Threefold repetition.
+- Fifty-move claims.
+- Seventy-five-move automatic draw.
+- Fivefold repetition.
+- Insufficient material.
+- Timeout.
+- Resignation.
+- Draw agreement.
+
+### Multiplayer testing
+
+Test:
+
+- Matchmaking.
+- Opponent pairing.
+- Real-time moves.
+- Clock synchronization.
+- Disconnections.
+- Reconnection.
+- Simultaneous requests.
+- Game completion.
+- Rematches.
+- Match privacy.
+- Rated game result persistence.
+
+### Platform testing
+
+Test:
+
+- Registration.
+- Login.
+- Password recovery.
+- Profile updates.
+- Statistics.
+- Puzzles.
+- Lessons.
+- Game Review.
+- PGN export.
+- FEN import.
+- Collections.
+- Tournament entry.
+- Clubs.
+- Messaging.
+- Notifications.
+- Cosmetic purchasing.
+- Cosmetic equipping.
+- Subscription management.
+
+### Visual testing
+
+Test:
+
+- Every piece model.
+- Every animation.
+- Every board theme.
+- White and Black perspectives.
+- Different aspect ratios.
+- Mobile performance.
+- Low graphics mode.
+- 2D fallback.
+- Reduced motion.
+
+Create automated tests wherever possible.
+
+---
+
+# 39. DEVELOPMENT EXECUTION STRATEGY
+
+This product is enormous. Do not attempt to implement everything in one unstructured file or build a huge collection of disconnected mock screens.
+
+Build using the following development sequence.
+
+## Phase 1 — Core Foundation
+
+- Project architecture.
+- Original UI.
+- Authentication.
+- User profiles.
+- Full chess rules.
+- 2D playable chessboard.
+- 3D chessboard.
+- Basic 3D pieces.
+- Legal moves.
+- Game clocks.
+- Local chess.
+- Bot opponents.
+- Game history.
+
+## Phase 2 — Multiplayer
+
+- Backend.
+- WebSocket integration.
+- Matchmaking.
+- Rated games.
+- Unrated games.
+- Friends.
+- Private challenges.
+- Daily Chess.
+- Reconnection.
+- Rematches.
+
+## Phase 3 — 3D Universe
+
+- 50 complete piece collections.
+- 50 environments.
+- Individual piece animations.
+- Camera controls.
+- Environment effects.
+- Audio.
+- Customization.
+- Cosmetic inventory.
+- 3D store.
+
+## Phase 4 — Chess Intelligence
+
+- Stockfish.
+- Analysis board.
+- Game Review.
+- Move classifications.
+- Evaluation graphs.
+- Opening Explorer.
+- Game Explorer.
+- Endgame tablebases.
+- Player statistics.
+
+## Phase 5 — Training Academy
+
+- Rated puzzles.
+- Daily Puzzle.
+- Puzzle Rush.
+- Puzzle Battle.
+- Custom puzzles.
+- Learn Path.
+- Lessons.
+- Coach.
+- Endgame practice.
+- Opening practice.
+- Vision Trainer.
+- Solo Chess.
+
+## Phase 6 — Competition
+
+- Arena tournaments.
+- Swiss tournaments.
+- Daily tournaments.
+- Club tournaments.
+- Leagues.
+- Simuls.
+- Leaderboards.
+- Team competitions.
+- Vote Chess.
+
+## Phase 7 — Community
+
+- Profiles.
+- Friends.
+- Followers.
+- Messages.
+- Chat.
+- Blogs.
+- Forums.
+- Activity Feed.
+- Clubs.
+- Collections.
+- Notifications.
+
+## Phase 8 — Media and Expansion
+
+- Live broadcasts.
+- Chess news.
+- ChessTV.
+- Video library.
+- Streamer directory.
+- Computer Chess Championship.
+- Historical game archive.
+- Community discovery.
+
+## Phase 9 — Business and Production
+
+- Membership plans.
+- Secure cosmetic store.
+- Subscription integrations.
+- Payment testing.
+- Security.
+- Moderation.
+- Mobile optimization.
+- Performance tuning.
+- Accessibility.
+- Final testing.
+
+---
+
+# 40. ABSOLUTE IMPLEMENTATION RULES
+
+These requirements are mandatory.
+
+1. Do not create a simple chess demo.
+2. Do not create only a landing page.
+3. Do not use static screenshots instead of real interfaces.
+4. Do not use fake multiplayer functionality.
+5. Do not create nonfunctional buttons.
+6. Do not use randomly generated statistics as real user statistics.
+7. Do not sacrifice chess rules for animation.
+8. Do not use a single generic animation for all chess pieces.
+9. Do not implement the 50 piece collections as simple color variations.
+10. Do not create 50 boards that are merely different colors of the same flat board.
+11. Every collection must be visually distinguishable.
+12. Every environment must have its own assets and atmosphere.
+13. All pieces must remain easy to recognize.
+14. All move animations must respect the authoritative game state.
+15. No visual effect may grant competitive advantages.
+16. Every implemented module must have working navigation.
+17. Every saved game must be persistent.
+18. Every account must have appropriate access controls.
+19. All critical operations must have error handling.
+20. All important screens must be responsive.
+21. Do not put the entire application in one enormous component or file.
+22. Do not leave critical functionality as TODO comments.
+23. Do not claim features are complete when they are only mockups.
+24. Clearly identify integrations that still need external credentials.
+25. Preserve existing working features when extending the application.
+26. Use original or appropriately licensed models, textures, fonts and sounds.
+
+---
+
+# 41. FINAL ACCEPTANCE CRITERIA
+
+The application is ready for its production release only when:
+
+- A user can create an account and log in.
+- A user can start and finish a legal chess game.
+- Chess rules are validated correctly.
+- Multiplayer games work between separate accounts.
+- Clocks synchronize correctly.
+- Bots can play complete games.
+- All required core game modes function.
+- Puzzles have validated answers.
+- Game Review works using an actual engine.
+- Analysis works.
+- User statistics are based on actual data.
+- Collections persist.
+- Tournaments run correctly.
+- Clubs have working membership systems.
+- Social functionality has proper privacy controls.
+- All 50 piece collections have implemented models.
+- All 50 boards have implemented environments.
+- Every chess role has its own animations.
+- The store can preview and equip owned cosmetics.
+- User preferences persist.
+- Mobile gameplay works.
+- The platform has a functioning 2D fallback.
+- Security and permission tests pass.
+- Critical functionality has automated tests.
+- No primary interface control is decorative or broken.
+
+Before declaring completion, produce:
+
+1. Architecture summary.
+2. Full source code.
+3. Database schema.
+4. Backend setup.
+5. Environment variable template.
+6. Installation instructions.
+7. Local development instructions.
+8. Deployment instructions.
+9. API documentation.
+10. Testing report.
+11. Implemented feature checklist.
+12. Incomplete integration checklist.
+13. Asset attribution and license record.
+
+If development has to be split into multiple stages, preserve the architecture and existing work. Continue from the current implementation rather than rebuilding everything or replacing functional features with placeholders.
+
+# FINAL DIRECTIVE
+
+Build CHRONICLE: REALMS OF CHESS as a genuinely functional, premium-quality, visually stunning and scalable 3D chess ecosystem.
+
+The standard must be:
+
+**The complete functionality of a professional international chess platform, combined with the immersion of a high-end 3D strategy game.**
+
+The 3D experience must be extraordinary, but chess must always remain the heart of the product.
+
+Make it easy for a complete beginner to start playing and deep enough for serious competitive players to use every day.
+
+Do not stop after creating the homepage. Build the actual product, module by module, and verify every major feature.
